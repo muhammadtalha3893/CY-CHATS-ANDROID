@@ -6,7 +6,6 @@
 
 **CY-CHATS** is an end-to-end encrypted messaging web app. Anyone can create an account with an email address or a Google account, protect it with an authenticator app (TOTP), and exchange messages, media and calls that are encrypted and decrypted **entirely in the browser** — the server stores only ciphertext it cannot read.
 
-- 🔗 **Live app:** [cy-chats-xxax.arcada.app](https://cy-chats-xxax.arcada.app/)
 - 📦 **Repository:** [muhammadtalha3893/CY-CHATS](https://github.com/muhammadtalha3893/CY-CHATS)
 
 > **Status:** working product prototype · not independently audited · honest about limits (see [Threat model](#threat-model) and [Known limitations](#known-limitations)).
