@@ -1,0 +1,18 @@
+{
+  "name": "CY-CHATS — Encrypted Messaging",
+  "short_name": "CY-CHATS",
+  "description": "A second layer. A safer space. End-to-end encrypted messaging.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1D5743",
+  "theme_color": "#1D5743",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
